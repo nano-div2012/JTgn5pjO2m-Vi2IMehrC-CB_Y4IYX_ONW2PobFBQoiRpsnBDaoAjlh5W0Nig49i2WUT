@@ -1,6 +1,9 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "SpiderMan 2D",
+  "packageName": "com.spiderman2d.apk",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "wake_lock"
+  ]
 }
